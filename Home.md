@@ -5,3 +5,10 @@
 // .AsSpan()
 // .Slice()
 ```
+
+`Memory<T>`
+
+```cs
+
+// .Span.Slice()
+```
