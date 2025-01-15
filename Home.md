@@ -19,7 +19,7 @@
 // .Return()
 ```
 
-`System.IO.PipeLines`
+`System.IO.Pipelines`
 ```cs
 // ReadOnlySequence<T>
 ```
