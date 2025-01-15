@@ -1,5 +1,5 @@
 ### Memory Allocations
-Span\<T\>
+Span\<T\> / ReadOnlySpan\<T\>
 
 ```cs
 // .AsSpan()
