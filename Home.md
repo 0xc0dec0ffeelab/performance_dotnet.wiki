@@ -14,3 +14,6 @@
 ```
 
 `ArrayPool`
+```cs
+// .Shared.Rent(int length)
+```
