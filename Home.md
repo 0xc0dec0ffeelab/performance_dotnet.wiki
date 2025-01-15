@@ -1,7 +1,8 @@
 ### Memory Allocations
-Span\<T\> / ReadOnlySpan\<T\>
+`Span<T>` / `ReadOnlySpan<T>`
 
 ```cs
 // .AsSpan()
 // .Slice()
 ```
+Limitation: stack only `value type`
