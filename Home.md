@@ -13,7 +13,7 @@
 // .Span.Slice()
 ```
 
-`ArrayPool`
+`ArrayPool`/`MemoryPool`
 ```cs
 // .Shared.Rent(int length)
 // .Return()
