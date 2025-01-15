@@ -16,7 +16,9 @@
 `ArrayPool`
 ```cs
 // .Shared.Rent(int length)
-// .Return
+// .Return()
 ```
 
 `System.IO.PipeLines`
+```cs
+```
