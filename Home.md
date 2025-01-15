@@ -25,4 +25,4 @@
 ```
 
 
-`ref return` / `ref local`
+`ref return` / `ref local` / `ref readonly return` / `ref struct`
