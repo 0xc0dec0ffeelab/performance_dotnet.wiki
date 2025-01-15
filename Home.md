@@ -12,3 +12,5 @@
 
 // .Span.Slice()
 ```
+
+`ArrayPool`
