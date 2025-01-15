@@ -21,4 +21,5 @@
 
 `System.IO.PipeLines`
 ```cs
+// ReadOnlySequence<T>
 ```
