@@ -5,4 +5,3 @@
 // .AsSpan()
 // .Slice()
 ```
-Limitation: stack only `value type` - ref struct
