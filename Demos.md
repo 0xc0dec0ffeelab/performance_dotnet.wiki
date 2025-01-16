@@ -4,3 +4,6 @@
 
 ### Matt Ellis
 1.[Writing Allocation Free Code in C# samples @citizenmatt](https://github.com/citizenmatt/RefSemantics)
+
+### Daniel Marbach
+1.[Performance tricks I learned from contributing to the Azure .NET SDK @danielmarbach](https://github.com/danielmarbach/PerformanceTricksAzureSDK)
