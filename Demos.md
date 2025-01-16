@@ -1,0 +1,6 @@
+## Steve Gordon
+1.[Turbocharged: Writing High-Performance C# and .NET Code - Steve Gordon - NDC Oslo 2024](https://www.youtube.com/watch?v=2SXr48OYxbA) \
+[Demo codes](https://github.com/stevejgordon/TurbochargedDemos)
+
+### Matt Ellis
+1.[Writing Allocation Free Code in C# samples @citizenmatt](https://github.com/citizenmatt/RefSemantics)
