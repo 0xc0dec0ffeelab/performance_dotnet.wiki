@@ -7,3 +7,6 @@
 
 ### Daniel Marbach
 1.[Performance tricks I learned from contributing to the Azure .NET SDK @danielmarbach](https://github.com/danielmarbach/PerformanceTricksAzureSDK)
+
+### Deep .NET series
+[Deep .NET @dotnet](https://www.youtube.com/playlist?list=PLdo4fOcmZ0oX8eqDkSw4hH9cSehrGgdr1)
