@@ -10,3 +10,6 @@
 
 ### Deep .NET series
 [Deep .NET @dotnet](https://www.youtube.com/playlist?list=PLdo4fOcmZ0oX8eqDkSw4hH9cSehrGgdr1)
+
+### Yoshifumi Kawai (neuecc)
+[Modern High Performance C# 2023 Edition](https://neuecc.medium.com/modern-high-performance-c-2023-edition-cd9a81838ad8)
